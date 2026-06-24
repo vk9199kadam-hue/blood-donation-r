@@ -237,6 +237,92 @@
     border-radius:12px;
     border:3px solid var(--orange);
   }
+  .profile-card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .profile-card-link:hover {
+    transform: translateY(-5px);
+  }
+  .profile-card {
+    background: white;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 8px 24px rgba(214,40,40,0.08);
+    border-left: 8px solid var(--orange);
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 20px;
+  }
+  .profile-avatar {
+    width: 80px;
+    height: 80px;
+    background: var(--red);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.2em;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  .profile-info h3 {
+    color: var(--darkred);
+    font-size: 1.5em;
+    margin-bottom: 5px;
+    text-align: left;
+  }
+  .profile-info p {
+    color: #555;
+    margin-bottom: 6px;
+    font-size: 0.95em;
+    text-align: left;
+  }
+  .profile-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 20px;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #fde2d0;
+  }
+  .profile-detail-item {
+    font-size: 0.9em;
+    color: #444;
+    text-align: left;
+  }
+  .profile-link-btn {
+    display: inline-block;
+    margin-top: 15px;
+    background: var(--red);
+    color: white;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.9em;
+    text-align: center;
+    transition: background 0.2s;
+  }
+  .profile-card-link:hover .profile-link-btn {
+    background: var(--darkred);
+  }
+  @media (max-width: 600px) {
+    .profile-card {
+      flex-direction: column;
+      text-align: center;
+      padding: 20px;
+    }
+    .profile-info h3, .profile-info p, .profile-detail-item {
+      text-align: center;
+    }
+    .profile-details {
+      grid-template-columns: 1fr;
+    }
+  }
 </style>
 </head>
 <body>
@@ -259,6 +345,7 @@
   <a href="#recommendations">Recommendations</a>
   <a href="#impact">Impact</a>
   <a href="#conclusion">Conclusion</a>
+  <a href="#developer">Developer</a>
 </nav>
 
 <section id="summary">
@@ -560,6 +647,29 @@
     <p><b>Recommendations:</b> Launch youth programs, improve health optimization, build a rare donor registry, strengthen retention strategies, and engage senior donors more effectively.</p>
     <p><b>Overall Assessment:</b> The blood donation program demonstrates strong foundational performance with a balanced and active donor base and growing collection trends. Strategic interventions are needed to expand youth participation, improve eligibility rates, and enhance donor retention for a sustainable future supply.</p>
   </div>
+</section>
+
+<section id="developer" style="background:#fff8f3;">
+  <h2>👨‍💻 Developer Profile</h2>
+  <p style="margin-bottom: 20px; color: #555;">Click the card below to visit my personal portfolio website and view my other projects.</p>
+  
+  <a href="https://profile-2-rho.vercel.app/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAb21jcASoqwtleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAafLQJe5qIjYXGrVRb-k6jSZj3e0q8cYZo0i9V4daIapnF6qLo7enU3o7BZbJA_aem_OIW4QyGes48cpaNFwQxhaA" target="_blank" class="profile-card-link">
+    <div class="profile-card">
+      <div class="profile-avatar">VK</div>
+      <div class="profile-info">
+        <h3>Viraj Kadam</h3>
+        <p><strong>RIT College</strong> — Computer Science & Engineering (CSE) Department</p>
+        <p><strong>Project:</strong> Data Analysis Internship Report</p>
+        
+        <div class="profile-details">
+          <div class="profile-detail-item"><strong>📧 Email:</strong> vk9199kadam@gmail.com</div>
+          <div class="profile-detail-item"><strong>📞 Phone:</strong> +91 9359075793</div>
+        </div>
+        
+        <div class="profile-link-btn">👉 Visit My Personal Profile Website</div>
+      </div>
+    </div>
+  </a>
 </section>
 
 <footer style="display: flex; flex-direction: column; gap: 10px; align-items: center;">
