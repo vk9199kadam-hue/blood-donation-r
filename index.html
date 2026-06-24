@@ -53,6 +53,10 @@
     top:0;
     z-index:10;
     box-shadow:0 2px 8px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease-in-out;
+  }
+  .nav-hidden {
+    transform: translateY(-100%);
   }
   nav a{
     color:white;
@@ -243,6 +247,7 @@
   <span class="drop" style="top:10px;left:50%;">🩸</span>
   <h1>🩸 Blood Donation Data Report</h1>
   <p>A simple, easy-to-understand summary of the full project report</p>
+  <p style="margin-top: 15px; font-size: 1.1em; font-weight: bold; opacity: 0.95; background: rgba(0, 0, 0, 0.2); display: inline-block; padding: 6px 16px; border-radius: 20px;">Prepared by Viraj Kadam</p>
 </header>
 
 <nav>
@@ -557,9 +562,27 @@
   </div>
 </section>
 
-<footer>
-  Made simple from the original "Blood Donation Data Analysis & Donor Insights" Final Report — Data Science & Analytics Internship Project
+<footer style="display: flex; flex-direction: column; gap: 10px; align-items: center;">
+  <p>Made simple from the original "Blood Donation Data Analysis & Donor Insights" Final Report — Data Science & Analytics Internship Project</p>
+  <p style="font-weight: 700; font-size: 1.05em; background: rgba(255, 255, 255, 0.15); padding: 8px 18px; border-radius: 20px; border: 1px dashed rgba(255,255,255,0.3);">Entire Report Prepared & Developed by Viraj Kadam</p>
 </footer>
 
+<script>
+  let lastScrollY = window.scrollY;
+  const nav = document.querySelector('nav');
+
+  window.addEventListener('scroll', () => {
+    const currentScrollY = window.scrollY;
+    
+    // Hide navbar when scrolling down past 100px, show when scrolling up
+    if (currentScrollY > lastScrollY && currentScrollY > 100) {
+      nav.classList.add('nav-hidden');
+    } else {
+      nav.classList.remove('nav-hidden');
+    }
+    
+    lastScrollY = currentScrollY;
+  });
+</script>
 </body>
 </html>
