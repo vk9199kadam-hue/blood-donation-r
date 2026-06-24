@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" rx="24" fill="#fff8f3"/>
+  <rect x="40" y="40" width="1120" height="620" rx="20" fill="#ffffff" stroke="#f77f00" stroke-width="4"/>
+  <rect x="80" y="90" width="1040" height="70" rx="14" fill="#d62828"/>
+  <text x="120" y="135" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700">Power BI Dashboard</text>
+  <rect x="80" y="190" width="300" height="180" rx="16" fill="#fde2d0"/>
+  <rect x="410" y="190" width="300" height="180" rx="16" fill="#ffe7c2"/>
+  <rect x="740" y="190" width="320" height="180" rx="16" fill="#fbe2e2"/>
+  <rect x="80" y="410" width="980" height="200" rx="16" fill="#f7f7f7" stroke="#d62828" stroke-width="2"/>
+  <rect x="120" y="450" width="220" height="120" rx="10" fill="#d62828"/>
+  <rect x="360" y="450" width="220" height="120" rx="10" fill="#f77f00"/>
+  <rect x="600" y="450" width="220" height="120" rx="10" fill="#a4161a"/>
+  <rect x="840" y="450" width="180" height="120" rx="10" fill="#ffba08"/>
+  <text x="120" y="250" fill="#3a1212" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600">Donor Trends</text>
+  <text x="410" y="250" fill="#3a1212" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600">Eligibility</text>
+  <text x="740" y="250" fill="#3a1212" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600">Blood Groups</text>
+  <text x="100" y="620" fill="#3a1212" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600">Interactive BI report placeholder for presentation</text>
+</svg>
